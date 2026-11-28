@@ -19,7 +19,7 @@ Flash escrito en Rust que se compila a WebAssembly:
 <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 ```
 
-Ese es el único cambio hecho al código original. Para verlo en local hay que servirlo por
+Esa línea y la ruta local de los íconos de correo (ver Notas) son los únicos cambios al código original. Para verlo en local hay que servirlo por
 HTTP, porque Ruffle no funciona desde `file://`:
 
 ```sh
@@ -49,8 +49,10 @@ imágenes y ActionScript de los `.swf`, sirve [JPEXS Free Flash Decompiler](http
 
 ## Notas
 
-- El botón de correo y sus imágenes apuntan a `arquitecturaucv.cl`, el dominio antiguo de la
-  escuela, que ya no existe. El ícono se ve roto y se dejó así a propósito.
+- Los íconos del botón de correo (`images/mail.gif`, `images/mail_f2.gif`) venían de
+  `arquitecturaucv.cl`, el dominio antiguo de la escuela, que ya no existe. Se recuperaron
+  del Wayback Machine y ahora se sirven desde el repo. La dirección de correo del enlace
+  sigue siendo la original y probablemente ya no funciona.
 - El HTML está en `iso-8859-1` y usa los scripts de rollover de Dreamweaver. Se conserva tal
   como estaba.
 - El repositorio pesa ~200 MB, casi todo en `.fla` de ~10 MB. Ningún archivo supera el
