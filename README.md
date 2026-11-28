@@ -16,10 +16,14 @@ trae Flash Player. Por eso `index.html` carga [Ruffle](https://ruffle.rs), un em
 Flash escrito en Rust que se compila a WebAssembly:
 
 ```html
+<script>window.RufflePlayer = window.RufflePlayer || {}; window.RufflePlayer.config = { autoplay: "on", unmuteOverlay: "hidden" };</script>
 <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 ```
 
-Esa línea y la ruta local de los íconos de correo (ver Notas) son los únicos cambios al código original. Para verlo en local hay que servirlo por
+La configuración hace que la película arranque sola, sin el botón de play. Si la película
+tiene sonido, el navegador puede silenciarlo hasta el primer clic.
+
+Esas líneas y la ruta local de los íconos de correo (ver Notas) son los únicos cambios al código original. Para verlo en local hay que servirlo por
 HTTP, porque Ruffle no funciona desde `file://`:
 
 ```sh
